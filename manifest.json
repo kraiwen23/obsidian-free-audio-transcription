@@ -1,0 +1,11 @@
+{
+  "id": "free-audio-transcription",
+  "name": "Free Audio Transcription",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.0",
+  "description": "Turn voice recordings and audio files into text with Whisper. No API key, no account, works on mobile. 5 free minutes per day.",
+  "author": "kraiwen23",
+  "authorUrl": "https://github.com/kraiwen23",
+  "fundingUrl": "https://github.com/kraiwen23/obsidian-free-audio-transcription#support",
+  "isDesktopOnly": false
+}
