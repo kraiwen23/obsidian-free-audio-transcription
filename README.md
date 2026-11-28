@@ -23,6 +23,8 @@ This plugin **sends the audio file you choose to transcribe** over HTTPS to `htt
 
 If you need fully offline transcription, use a local Whisper plugin instead.
 
+**Vault access.** The plugin reads the list of files in your vault in exactly one place: the command *Transcribe an audio file to a new note*, which shows a picker of **audio files only** (`.mp3 .m4a .wav .ogg .webm .flac` etc., newest first). Non-audio files are filtered out immediately and never read. It writes only one thing: the new note with the transcript (or the transcript inserted into the note you are editing).
+
 ## Install
 
 Until the plugin appears in *Community plugins*, install it with [BRAT](https://github.com/TfTHacker/obsidian42-brat): *BRAT → Add beta plugin →* `kraiwen23/obsidian-free-audio-transcription`.
